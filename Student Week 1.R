@@ -7,6 +7,10 @@
 # ----------------------------------------------------------------------------------
 # Basic Math in R
 # ----------------------------------------------------------------------------------
+rm(list = ls())
+getwd()
+setwd("C:/Users/puny_/OneDrive/Documents/Data Science Course")
+
 
 # Addition
 
@@ -114,7 +118,7 @@ sd(numbers)
 pets <- c("Dogs", "Cats", "Horses", "Birds", "Fishes")
 
 # Case sensitivity example. Remove the # and run this line to see the error:
-# Pets      # Error: object 'Pets' not found
+Pets      # Error: object 'Pets' not found
 pets        # This one works
 
 # What is the difference between these two lines? Run both and compare
