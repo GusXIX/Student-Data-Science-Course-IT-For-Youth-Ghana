@@ -117,7 +117,7 @@ sd(numbers)
 
 pets <- c("Dogs", "Cats", "Horses", "Birds", "Fishes")
 
-# Case sensitivity example. Remove the # and run this line to see the error:
+# Case sensitivity example
 Pets      # Error: object 'Pets' not found
 pets        # This one works
 
